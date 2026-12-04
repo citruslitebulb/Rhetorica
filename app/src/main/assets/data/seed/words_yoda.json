@@ -18,7 +18,7 @@
     "example": "Fear is the path to the dark side. Fear leads to anger. Anger leads to hate. Hate leads to suffering.",
     "partOfSpeech": "noun",
     "oratorId": 30,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Star Wars: Episode I - The Phantom Menace",
     "speech": "Yoda's Warning to Anakin",
     "categories": ["courage", "humanities"]
@@ -42,7 +42,7 @@
     "example": "Attachment is the path to fear; train yourself to let go of everything you fear to lose.",
     "partOfSpeech": "noun",
     "oratorId": 30,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Star Wars: Episode III - Revenge of the Sith",
     "speech": "Yoda's Advice to Anakin",
     "categories": ["humanities", "courage"]
@@ -228,7 +228,7 @@
     "example": "Composure you must keep, when fear the path becomes.",
     "partOfSpeech": "noun",
     "oratorId": 30,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Do or Do Not",
     "speech": "Do or Do Not",
     "categories": [

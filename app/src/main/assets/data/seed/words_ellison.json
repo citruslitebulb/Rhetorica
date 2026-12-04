@@ -18,7 +18,7 @@
     "example": "Superiority is the aim: building the most advanced technology not to follow, but to lead.",
     "partOfSpeech": "noun",
     "oratorId": 26,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Oracle keynotes",
     "speech": "Oracle OpenWorld Keynote Vision",
     "categories": ["tech", "leadership"]
@@ -150,7 +150,7 @@
     "definition": "Without pity or compassion; relentlessly severe (in pursuit of goals).",
     "example": "A ruthless focus on the mission can still leave room for loyalty to people who ship.",
     "partOfSpeech": "adjective",
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Leadership style commentary",
     "speech": "Leadership remarks",
     "categories": ["leadership", "courage"]
@@ -162,7 +162,7 @@
     "definition": "The complex structure of a system; the art of designing structures.",
     "example": "Software architecture is destiny: choose poorly and every feature becomes a tax.",
     "partOfSpeech": "noun",
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Engineering strategy",
     "speech": "Engineering keynotes",
     "categories": ["tech", "leadership", "legacy"]
@@ -186,7 +186,7 @@
     "definition": "A firmly held belief or opinion.",
     "example": "Ellison's conviction for innovators: 'be prepared for everyone telling you you're nuts.'",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": ["leadership", "courage", "inspirational"],
     "source": "Oracle keynotes",
     "speech": "Oracle OpenWorld Keynote Vision"
@@ -198,7 +198,7 @@
     "example": "The incumbent, he likes to say, is the one with the most to lose when the architecture changes.",
     "partOfSpeech": "noun",
     "oratorId": 26,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Oracle OpenWorld Keynote Vision",
     "speech": "Oracle OpenWorld Keynote Vision",
     "categories": [
@@ -213,7 +213,7 @@
     "example": "Throughput is not a number for a slide; it is whether the system still answers on a Monday morning.",
     "partOfSpeech": "noun",
     "oratorId": 26,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Oracle OpenWorld Keynote Vision",
     "speech": "Oracle OpenWorld Keynote Vision",
     "categories": [
@@ -258,7 +258,7 @@
     "example": "Consolidation of the data center, he argued, is how computing stops wasting itself.",
     "partOfSpeech": "noun",
     "oratorId": 26,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Oracle OpenWorld Keynote Vision",
     "speech": "Oracle OpenWorld Keynote Vision",
     "categories": [

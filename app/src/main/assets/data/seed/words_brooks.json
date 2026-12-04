@@ -230,7 +230,7 @@
     "definition": "A firmly held belief or opinion.",
     "example": "Brooks forges conviction in one line: 'This is your time.'",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": [
       "leadership",
       "courage"
@@ -365,7 +365,7 @@
     "example": "Ferocity without a system is just noise. He wanted both.",
     "partOfSpeech": "noun",
     "oratorId": 34,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "This Is Your Time",
     "speech": "This Is Your Time",
     "categories": [

@@ -21,7 +21,7 @@
     "example": "But, in fact, discipline is the pathway to freedom.",
     "partOfSpeech": "noun",
     "oratorId": 62,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Extreme Ownership",
     "speech": "Discipline Equals Freedom",
     "categories": [
@@ -126,7 +126,7 @@
     "example": "Ego clouds and disrupts everything: the planning process, the ability to take good advice, and the ability to accept constructive criticism.",
     "partOfSpeech": "verb",
     "oratorId": 62,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Extreme Ownership",
     "speech": "Ego",
     "categories": [
@@ -171,7 +171,7 @@
     "example": "If substandard performance is accepted and no one is held accountable, that poor performance becomes the new standard.",
     "partOfSpeech": "adjective",
     "oratorId": 62,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Extreme Ownership",
     "speech": "Standards",
     "categories": [
@@ -261,7 +261,7 @@
     "example": "Our freedom to operate and maneuver had increased substantially through disciplined procedures.",
     "partOfSpeech": "adverb",
     "oratorId": 62,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Extreme Ownership",
     "speech": "Discipline Equals Freedom",
     "categories": [
@@ -291,12 +291,55 @@
     "example": "So get up, dust off, reload, recalibrate, re-engage — and go out on the attack.",
     "partOfSpeech": "verb",
     "oratorId": 62,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Jocko Podcast",
     "speech": "Good",
     "categories": [
       "courage",
       "leadership"
+    ]
+  },
+  {
+    "id": 71019,
+    "word": "stifle",
+    "definition": "To smother or hold back.",
+    "example": "Too much discipline, too many processes and too many standard procedures, completely inhibits and stifles the initiative of subordinates.",
+    "partOfSpeech": "verb",
+    "oratorId": 62,
+    "complexity": "advanced",
+    "source": "The Dichotomy of Leadership",
+    "speech": "The Dichotomy of Leadership",
+    "categories": [
+      "leadership"
+    ]
+  },
+  {
+    "id": 71020,
+    "word": "inhibit",
+    "definition": "To restrain or hinder.",
+    "example": "Too much discipline, too many processes and too many standard procedures, completely inhibits and stifles the initiative of subordinates.",
+    "partOfSpeech": "verb",
+    "oratorId": 62,
+    "complexity": "advanced",
+    "source": "The Dichotomy of Leadership",
+    "speech": "The Dichotomy of Leadership",
+    "categories": [
+      "leadership"
+    ]
+  },
+  {
+    "id": 71021,
+    "word": "dichotomies",
+    "definition": "Splits between two opposed things that still have to be held together.",
+    "example": "There are limitless dichotomies in leadership.",
+    "partOfSpeech": "noun",
+    "oratorId": 62,
+    "complexity": "advanced",
+    "source": "The Dichotomy of Leadership",
+    "speech": "The Dichotomy of Leadership",
+    "categories": [
+      "leadership",
+      "humanities"
     ]
   }
 ]

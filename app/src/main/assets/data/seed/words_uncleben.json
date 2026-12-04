@@ -18,7 +18,7 @@
     "example": "With great power comes great responsibility.",
     "partOfSpeech": "noun",
     "oratorId": 27,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Spider-Man (2002)",
     "speech": "Uncle Ben's Final Lesson",
     "categories": ["leadership", "humanities"]
@@ -114,7 +114,7 @@
     "example": "Accountability refuses the sideline: I can’t just watch bad things happen; I have to do something; I have to be better.",
     "partOfSpeech": "noun",
     "oratorId": 27,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Spider-Man (2002)",
     "speech": "Peter Parker's Reflection on Responsibility",
     "categories": ["leadership", "humanities", "courage", "democracy"]
@@ -174,7 +174,7 @@
     "definition": "A firmly held belief or opinion.",
     "example": "Ben's conviction never wavers: power must protect people, never hurt them.",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": ["leadership", "courage"],
     "source": "Spider-Man (2002)",
     "speech": "Uncle Ben's Final Lesson"
@@ -186,7 +186,7 @@
     "definition": "The quality of being coherent and intelligible.",
     "example": "Ben states it with clarity: 'With great power comes great responsibility.'",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": ["leadership", "humanities"],
     "source": "Spider-Man (2002)",
     "speech": "Uncle Ben's Final Lesson"
@@ -273,7 +273,7 @@
     "example": "Prudence is not hiding; it is thinking about who gets hurt if you are wrong.",
     "partOfSpeech": "noun",
     "oratorId": 27,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Uncle Ben's Final Lesson",
     "speech": "Uncle Ben's Final Lesson",
     "categories": [
@@ -333,7 +333,7 @@
     "example": "The corollary of great power is not glory. It is the obligation to use it carefully.",
     "partOfSpeech": "noun",
     "oratorId": 27,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Uncle Ben's Final Lesson",
     "speech": "Uncle Ben's Final Lesson",
     "categories": [

@@ -6,7 +6,7 @@
     "definition": "Freedom from oppressive restriction on one's way of life or political views.",
     "example": "I know not what course others may take; but as for me, give me liberty, or give me death!",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Give Me Liberty or Give Me Death",
     "speech": "Give Me Liberty or Give Me Death",
     "categories": [
@@ -300,7 +300,7 @@
     "example": "We have implored its interposition to arrest the tyrannical hands of the ministry and Parliament.",
     "partOfSpeech": "adjective",
     "oratorId": 42,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Give Me Liberty or Give Me Death",
     "speech": "Give Me Liberty or Give Me Death",
     "categories": [
@@ -330,7 +330,7 @@
     "example": "Our petitions have been slighted; our remonstrances have produced additional violence and insult; our supplications have been disregarded.",
     "partOfSpeech": "verb",
     "oratorId": 42,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Give Me Liberty or Give Me Death",
     "speech": "Give Me Liberty or Give Me Death",
     "categories": [
@@ -375,7 +375,7 @@
     "example": "A formidable fleet, he said, is not sent to reconcile with a free people.",
     "partOfSpeech": "adjective",
     "oratorId": 42,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Give Me Liberty or Give Me Death",
     "speech": "Give Me Liberty or Give Me Death",
     "categories": [

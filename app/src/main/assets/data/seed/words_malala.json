@@ -59,7 +59,7 @@
     "example": "The terrorists thought that they would change my aims and stop my ambitions. But nothing changed in my life except this: weakness, fear and hopelessness died. Strength, power and courage were born.",
     "partOfSpeech": "noun",
     "oratorId": 17,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "United Nations Speech",
     "speech": "Education for All (UN themes)",
     "categories": [
@@ -75,7 +75,7 @@
     "example": "I speak not for myself, but so those without a voice can be heard. Those who have fought for their rights. Their right to live in peace. Their right to be treated with dignity. Their right to equality of opportunity. Their right to be educated.",
     "partOfSpeech": "noun",
     "oratorId": 17,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "United Nations Speech",
     "speech": "Education for All (UN themes)",
     "categories": [
@@ -222,7 +222,7 @@
     "example": "The extremists are afraid of books and pens. The power of education frightens them.",
     "partOfSpeech": "noun",
     "oratorId": 17,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "United Nations Speech",
     "speech": "Education for All (UN themes)",
     "categories": [
@@ -304,7 +304,7 @@
     "example": "We call upon all governments to fight against terrorism and violence, to protect children from brutality and harm.",
     "partOfSpeech": "noun",
     "oratorId": 17,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Education for All",
     "speech": "Education for All (UN themes)",
     "categories": [
@@ -424,7 +424,7 @@
     "example": "Illiteracy is a weapon, she told the United Nations, aimed first at girls.",
     "partOfSpeech": "noun",
     "oratorId": 17,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Education for All",
     "speech": "Education for All (UN themes)",
     "categories": [
@@ -439,7 +439,7 @@
     "example": "Mobilization of fathers and brothers, not only of girls, was how she said a village changes.",
     "partOfSpeech": "noun",
     "oratorId": 17,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Education for All",
     "speech": "Education for All (UN themes)",
     "categories": [

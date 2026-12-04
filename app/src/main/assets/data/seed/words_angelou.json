@@ -111,7 +111,7 @@
     "example": "Nothing can dim the light which shines from within.",
     "partOfSpeech": "noun",
     "oratorId": 16,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Various writings and speeches",
     "speech": "Multiple",
     "categories": [
@@ -176,7 +176,7 @@
     "example": "History, despite its wrenching pain, cannot be unlived, but if faced with courage, need not be lived again.",
     "partOfSpeech": "adjective",
     "oratorId": 16,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "On the Pulse of Morning (Inaugural Poem)",
     "speech": "Inaugural Poem for President Bill Clinton",
     "categories": [
@@ -192,7 +192,7 @@
     "example": "History, despite its wrenching pain, cannot be unlived, but if faced with courage, need not be lived again.",
     "partOfSpeech": "noun",
     "oratorId": 16,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "On the Pulse of Morning (Inaugural Poem)",
     "speech": "Inaugural Poem for President Bill Clinton",
     "categories": [
@@ -303,7 +303,7 @@
     "example": "You can practice any virtue erratically, but nothing consistently without courage.",
     "partOfSpeech": "adverb",
     "oratorId": 16,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "On Courage and Rising",
     "speech": "On Courage and Rising",
     "categories": [
@@ -423,7 +423,7 @@
     "example": "Courage is the mettle that lets a person practice virtue more than once.",
     "partOfSpeech": "noun",
     "oratorId": 16,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "On Courage and Rising",
     "speech": "On Courage and Rising",
     "categories": [

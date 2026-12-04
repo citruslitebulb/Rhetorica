@@ -21,7 +21,7 @@
     "example": "He named the hypocrisy of praising freedom while protecting the machinery of bondage.",
     "partOfSpeech": "noun",
     "oratorId": 6,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "What to the Slave Is the Fourth of July?",
     "speech": "What to the Slave Is the Fourth of July?",
     "categories": [
@@ -37,7 +37,7 @@
     "example": "His Fourth of July oration was an indictment of a nation celebrating liberty while denying it.",
     "partOfSpeech": "noun",
     "oratorId": 6,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "What to the Slave Is the Fourth of July?",
     "speech": "What to the Slave Is the Fourth of July?",
     "categories": [
@@ -87,7 +87,7 @@
     "example": "If there is no struggle, there is no progress. Those who profess to favor freedom, and yet depreciate agitation, are men who want crops without plowing up the ground.",
     "partOfSpeech": "noun",
     "oratorId": 6,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "West India Emancipation speech",
     "speech": "West India Emancipation",
     "categories": [
@@ -136,7 +136,7 @@
     "example": "Freedom is the hinge of Lectures on literacy and freedom: without it the rest is decoration.",
     "partOfSpeech": "noun",
     "oratorId": 6,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Various lectures on literacy and freedom",
     "speech": "Lectures on literacy and freedom",
     "categories": [
@@ -248,7 +248,7 @@
     "example": "I expose slavery in this country, because to expose it is to kill it. Slavery is one of those monsters of darkness to whom the light of truth is death.",
     "partOfSpeech": "noun",
     "oratorId": 6,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "What to the Slave Is the Fourth of July?",
     "speech": "What to the Slave Is the Fourth of July?",
     "categories": [
@@ -464,7 +464,7 @@
     "example": "Complicity, he told the North, did not require a whip in one's own hand.",
     "partOfSpeech": "noun",
     "oratorId": 6,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "What to the Slave Is the Fourth of July?",
     "speech": "What to the Slave Is the Fourth of July?",
     "categories": [
@@ -484,6 +484,81 @@
     "speech": "West India Emancipation",
     "categories": [
       "courage",
+      "leadership"
+    ]
+  },
+  {
+    "id": 71003,
+    "word": "impiety",
+    "definition": "A lack of reverence, especially toward what one claims to hold sacred.",
+    "example": "Your prayers and hymns, your sermons and thanksgivings, with all your religious parade and solemnity, are, to him, mere bombast, fraud, deception, impiety, and hypocrisy.",
+    "partOfSpeech": "noun",
+    "oratorId": 6,
+    "complexity": "advanced",
+    "source": "What to the Slave Is the Fourth of July?",
+    "speech": "What to the Slave Is the Fourth of July?",
+    "categories": [
+      "humanities",
+      "democracy"
+    ]
+  },
+  {
+    "id": 71004,
+    "word": "reproach",
+    "definition": "Blame or disapproval expressed openly.",
+    "example": "I would, to day, pour out a fiery stream of biting ridicule, blasting reproach, withering sarcasm, and stern rebuke.",
+    "partOfSpeech": "noun",
+    "oratorId": 6,
+    "complexity": "advanced",
+    "source": "What to the Slave Is the Fourth of July?",
+    "speech": "What to the Slave Is the Fourth of July?",
+    "categories": [
+      "humanities",
+      "courage"
+    ]
+  },
+  {
+    "id": 71005,
+    "word": "barbarity",
+    "definition": "Extreme cruelty.",
+    "example": "For revolting barbarity and shameless hypocrisy, America reigns without a rival.",
+    "partOfSpeech": "noun",
+    "oratorId": 6,
+    "complexity": "advanced",
+    "source": "What to the Slave Is the Fourth of July?",
+    "speech": "What to the Slave Is the Fourth of July?",
+    "categories": [
+      "humanities",
+      "democracy"
+    ]
+  },
+  {
+    "id": 71006,
+    "word": "fettered",
+    "definition": "Chained or restrained.",
+    "example": "I will, in the name of humanity which is outraged, in the name of liberty which is fettered, in the name of the constitution and the Bible, which are disregarded and trampled upon, dare to call in question and to denounce everything that serves to perpetuate slavery.",
+    "partOfSpeech": "adjective",
+    "oratorId": 6,
+    "complexity": "advanced",
+    "source": "What to the Slave Is the Fourth of July?",
+    "speech": "What to the Slave Is the Fourth of July?",
+    "categories": [
+      "humanities",
+      "democracy"
+    ]
+  },
+  {
+    "id": 71007,
+    "word": "equivocate",
+    "definition": "To speak in a way that hides one's meaning.",
+    "example": "I will not equivocate; I will not excuse.",
+    "partOfSpeech": "verb",
+    "oratorId": 6,
+    "complexity": "advanced",
+    "source": "What to the Slave Is the Fourth of July?",
+    "speech": "What to the Slave Is the Fourth of July?",
+    "categories": [
+      "humanities",
       "leadership"
     ]
   }

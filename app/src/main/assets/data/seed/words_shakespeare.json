@@ -52,7 +52,7 @@
     "example": "Hamlet at his most eloquent: 'What a piece of work is a man! How noble in reason, how infinite in faculty!'",
     "partOfSpeech": "adjective",
     "oratorId": 18,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Hamlet",
     "speech": "Hamlet, Act 2 Scene 2",
     "categories": [
@@ -229,7 +229,7 @@
     "example": "Now is the winter of our discontent made glorious summer by this sun of York.",
     "partOfSpeech": "noun",
     "oratorId": 18,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Richard III",
     "speech": "Richard III, Act 1 Scene 1 (Opening soliloquy)",
     "categories": [
@@ -321,7 +321,7 @@
     "definition": "An act of speaking one’s thoughts aloud when alone, especially in drama.",
     "example": "Hamlet’s soliloquy turns private dread into public philosophy of action and delay.",
     "partOfSpeech": "noun",
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "categories": [
       "arts",
       "humanities",
@@ -473,7 +473,7 @@
     "example": "There's the respect that makes calamity of so long life.",
     "partOfSpeech": "noun",
     "oratorId": 18,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Hamlet",
     "speech": "To be, or not to be",
     "categories": [
@@ -488,7 +488,7 @@
     "example": "Whether 'tis nobler in the mind to suffer the slings and arrows of outrageous fortune.",
     "partOfSpeech": "adjective",
     "oratorId": 18,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Hamlet",
     "speech": "To be, or not to be",
     "categories": [
@@ -503,7 +503,7 @@
     "example": "The fault, dear Brutus, is not in our stars, but in ourselves, that we are underlings.",
     "partOfSpeech": "noun",
     "oratorId": 18,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Julius Caesar",
     "speech": "Julius Caesar, Act 1 Scene 2 (Cassius to Brutus)",
     "categories": [
@@ -517,6 +517,36 @@
     "definition": "With deep earnestness.",
     "example": "'Tis a consummation devoutly to be wish'd.",
     "partOfSpeech": "adverb",
+    "oratorId": 18,
+    "complexity": "advanced",
+    "source": "Hamlet",
+    "speech": "To be, or not to be",
+    "categories": [
+      "arts",
+      "humanities"
+    ]
+  },
+  {
+    "id": 71008,
+    "word": "bodkin",
+    "definition": "A small dagger or pointed instrument.",
+    "example": "When he himself might his quietus make With a bare bodkin?",
+    "partOfSpeech": "noun",
+    "oratorId": 18,
+    "complexity": "advanced",
+    "source": "Hamlet",
+    "speech": "To be, or not to be",
+    "categories": [
+      "arts",
+      "humanities"
+    ]
+  },
+  {
+    "id": 71009,
+    "word": "insolence",
+    "definition": "Rude and disrespectful boldness.",
+    "example": "The oppressor's wrong, the proud man's contumely, The pangs of despis'd love, the law's delay, The insolence of office, and the spurns That patient merit of th' unworthy takes",
+    "partOfSpeech": "noun",
     "oratorId": 18,
     "complexity": "advanced",
     "source": "Hamlet",

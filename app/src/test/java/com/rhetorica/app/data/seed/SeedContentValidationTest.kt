@@ -118,6 +118,34 @@ class SeedContentValidationTest {
     }
 
     @Test
+    fun `advanced labels are uncommon and every orator has an advanced pool`() {
+        val failures = mutableListOf<String>()
+        val counts = mutableMapOf<Long, Int>()
+        wordFiles().forEach { (fileName, words) ->
+            words.forEach { word ->
+                val headword = word.word.trim().lowercase()
+                if (word.complexity == "advanced" && headword in EVERYDAY_NOT_ADVANCED) {
+                    failures.add("$fileName: '$headword' is everyday and must not be labeled advanced")
+                }
+                if (word.complexity == "advanced") {
+                    val oratorId = word.oratorId ?: return@forEach
+                    counts[oratorId] = (counts[oratorId] ?: 0) + 1
+                }
+            }
+        }
+        wordFiles().forEach { (fileName, words) ->
+            val oratorId = words.firstOrNull()?.oratorId
+            val advanced = if (oratorId == null) 0 else counts[oratorId] ?: 0
+            if (advanced < MIN_ADVANCED_PER_ORATOR) {
+                failures.add("$fileName: only $advanced advanced words (min $MIN_ADVANCED_PER_ORATOR)")
+            }
+        }
+        if (failures.isNotEmpty()) {
+            fail("Advanced vocabulary is still too ordinary or too thin:\n${failures.joinToString("\n")}")
+        }
+    }
+
+    @Test
     fun `every theme has enough words for theme filters`() {
         val totals = mutableMapOf<String, Int>()
         wordFiles().forEach { (_, words) ->
@@ -177,6 +205,23 @@ class SeedContentValidationTest {
 
         /** Narrowest browse surface is one orator; keep every catalogue above quiz minimums. */
         private const val MIN_WORDS_PER_ORATOR = 16
+
+        /** Advanced has to be a real lesson, not a single leftover headword. */
+        private const val MIN_ADVANCED_PER_ORATOR = 2
+
+        /**
+         * Headwords a reader already knows. They may stay basic or intermediate.
+         * They must not be the Advanced Word of the Day.
+         */
+        private val EVERYDAY_NOT_ADVANCED = setOf(
+            "conviction", "courage", "clarity", "freedom", "liberty", "hope", "dream", "peace",
+            "love", "heart", "fear", "happiness", "faith", "country", "voice", "truth", "light",
+            "future", "power", "change", "justice",
+            "contract", "vibrant", "competence", "franchise", "capitalism", "equity",
+            "accountability", "resentment", "commodity", "hierarchy", "absolute", "capability",
+            "substantially", "overhaul", "cornerstone", "authentically", "disrupt", "habitual",
+            "perseverance", "paradigm", "renaissance", "procrastination", "perfectionism",
+        )
 
         /** Per-theme floors so single-theme filters stay rich (arts/tech are small by nature). */
         private val MIN_WORDS_PER_THEME = mapOf(

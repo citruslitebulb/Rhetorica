@@ -103,7 +103,7 @@
     "example": "For to be free is not merely to cast off one's chains, but to live in a way that respects and enhances the freedom of others.",
     "partOfSpeech": "noun",
     "oratorId": 12,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Long Walk to Freedom (autobiography; often delivered in speeches)",
     "speech": "Various post-release addresses",
     "categories": [
@@ -135,7 +135,7 @@
     "example": "I learned that courage was not the absence of fear, but the triumph over it.",
     "partOfSpeech": "noun",
     "oratorId": 12,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Long Walk to Freedom",
     "speech": "Autobiographical reflections in speeches",
     "categories": [
@@ -342,7 +342,7 @@
     "example": "We shall build a society assured of the inalienable right to human dignity — a rainbow nation at peace with itself.",
     "partOfSpeech": "adjective",
     "oratorId": 12,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Inaugural Address",
     "speech": "Inaugural Address (excerpt)",
     "categories": [
@@ -387,7 +387,7 @@
     "example": "A good head and a good heart are always a formidable combination.",
     "partOfSpeech": "adjective",
     "oratorId": 12,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Public remarks",
     "speech": "Inaugural Address (excerpt)",
     "categories": [
@@ -402,7 +402,7 @@
     "example": "Amnesty, he argued, was not forgetfulness; it was the price of a nation that meant to live together.",
     "partOfSpeech": "noun",
     "oratorId": 12,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Inaugural Address",
     "speech": "Inaugural Address (excerpt)",
     "categories": [
@@ -447,7 +447,7 @@
     "example": "He would not renounce the ideal of a free society, even if the court sent him to prison for life.",
     "partOfSpeech": "verb",
     "oratorId": 12,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Rivonia Trial",
     "speech": "Statement from the Dock at the Rivonia Trial",
     "categories": [
@@ -462,7 +462,7 @@
     "example": "I am fundamentally an optimist.",
     "partOfSpeech": "adverb",
     "oratorId": 12,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Later speeches",
     "speech": "Inaugural Address (excerpt)",
     "categories": [

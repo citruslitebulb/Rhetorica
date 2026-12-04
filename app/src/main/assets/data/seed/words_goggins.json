@@ -81,7 +81,7 @@
     "example": "But the truth is we all make habitual, self-limiting choices.",
     "partOfSpeech": "adjective",
     "oratorId": 63,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Can't Hurt Me",
     "speech": "Introduction",
     "categories": [
@@ -96,7 +96,7 @@
     "example": "But the truth is we all make habitual, self-limiting choices.",
     "partOfSpeech": "adjective",
     "oratorId": 63,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Can't Hurt Me",
     "speech": "Introduction",
     "categories": [
@@ -111,7 +111,7 @@
     "example": "Only you can master your mind, which is what it takes to live a bold life filled with accomplishments most people consider beyond their capability.",
     "partOfSpeech": "noun",
     "oratorId": 63,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Can't Hurt Me",
     "speech": "Introduction",
     "categories": [
@@ -156,7 +156,7 @@
     "example": "Our governor is buried deep in our minds, intertwined with our very identity.",
     "partOfSpeech": "noun",
     "oratorId": 63,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Can't Hurt Me",
     "speech": "The 40% Rule",
     "categories": [
@@ -171,7 +171,7 @@
     "example": "Our governor is buried deep in our minds, intertwined with our very identity.",
     "partOfSpeech": "adjective",
     "oratorId": 63,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Can't Hurt Me",
     "speech": "The 40% Rule",
     "categories": [
@@ -231,7 +231,7 @@
     "example": "Even when we feel like we've reached our absolute limit, we still have 60 percent more to give!",
     "partOfSpeech": "adjective",
     "oratorId": 63,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Can't Hurt Me",
     "speech": "The 40% Rule",
     "categories": [
@@ -297,6 +297,36 @@
     "categories": [
       "legacy",
       "courage"
+    ]
+  },
+  {
+    "id": 71022,
+    "word": "impeding",
+    "definition": "Holding back or getting in the way of.",
+    "example": "Under the hood we all have huge reservoirs of potential and a governor impeding us from reaching our maximum velocity.",
+    "partOfSpeech": "adjective",
+    "oratorId": 63,
+    "complexity": "advanced",
+    "source": "Can't Hurt Me",
+    "speech": "Can't Hurt Me",
+    "categories": [
+      "courage",
+      "leadership"
+    ]
+  },
+  {
+    "id": 71023,
+    "word": "reservoirs",
+    "definition": "Stored supplies held in reserve.",
+    "example": "Under the hood we all have huge reservoirs of potential and a governor impeding us from reaching our maximum velocity.",
+    "partOfSpeech": "noun",
+    "oratorId": 63,
+    "complexity": "advanced",
+    "source": "Can't Hurt Me",
+    "speech": "Can't Hurt Me",
+    "categories": [
+      "courage",
+      "inspirational"
     ]
   }
 ]

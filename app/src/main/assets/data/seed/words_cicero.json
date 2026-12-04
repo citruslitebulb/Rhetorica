@@ -78,7 +78,7 @@
     "example": "Liberty is the hinge of Philippica II: without it the rest is decoration.",
     "partOfSpeech": "noun",
     "oratorId": 2,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Philippic 2 (against Mark Antony)",
     "speech": "Philippica II",
     "categories": ["humanities", "democracy", "legacy", "courage"]
@@ -90,7 +90,7 @@
     "example": "Nothing is more noble, nothing more venerable than fidelity.",
     "partOfSpeech": "noun",
     "oratorId": 2,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "On Duties (De Officiis)",
     "speech": "De Officiis",
     "categories": ["humanities", "inspirational", "legacy"]
@@ -150,7 +150,7 @@
     "example": "Constancy is the hinge of De Officiis: without it the rest is decoration.",
     "partOfSpeech": "noun",
     "oratorId": 2,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "On Duties (De Officiis)",
     "speech": "De Officiis",
     "categories": ["humanities", "inspirational", "legacy", "courage"]
@@ -234,7 +234,7 @@
     "example": "Conspiracy is the hinge of In Catilinam I: without it the rest is decoration.",
     "partOfSpeech": "noun",
     "oratorId": 2,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "First Catilinarian Oration",
     "speech": "In Catilinam I",
     "categories": ["democracy", "humanities", "courage"]
@@ -246,7 +246,7 @@
     "definition": "Fluent, forceful, and persuasive speaking or writing.",
     "example": "Cicero treated eloquence as moral architecture—beauty built to carry truth.",
     "partOfSpeech": "noun",
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "categories": ["arts", "humanities", "leadership"],
     "source": "Orations",
     "speech": "In Catilinam I"
@@ -258,7 +258,7 @@
     "example": "The enemy is within the gates; it is with our own luxury, our own folly, our own criminality that we have to contend.",
     "partOfSpeech": "noun",
     "oratorId": 2,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "In Catilinam I",
     "speech": "In Catilinam I",
     "categories": [
@@ -273,7 +273,7 @@
     "example": "Nothing is more noble, nothing more venerable than fidelity.",
     "partOfSpeech": "adjective",
     "oratorId": 2,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "In Catilinam I",
     "speech": "In Catilinam I",
     "categories": [
@@ -363,7 +363,7 @@
     "example": "A consul without gravitas, he implied, cannot hold a frightened city together.",
     "partOfSpeech": "noun",
     "oratorId": 2,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "In Catilinam I",
     "speech": "In Catilinam I",
     "categories": [
@@ -378,7 +378,7 @@
     "example": "Sedition, he said, was no longer a rumor at the gates but a plot seated where the Senate could hear it.",
     "partOfSpeech": "noun",
     "oratorId": 2,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "In Catilinam I",
     "speech": "In Catilinam I",
     "categories": [

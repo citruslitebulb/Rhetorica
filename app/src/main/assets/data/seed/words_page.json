@@ -6,7 +6,7 @@
     "example": "I think the most important thing we can do as a company and as individuals is to focus on the things that are really going to move the needle, the 10x improvements, the moonshots.",
     "partOfSpeech": "noun",
     "oratorId": 24,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Google I/O Keynote on Moonshots",
     "speech": "Google I/O Keynote on Moonshots",
     "categories": ["tech", "inspirational", "legacy", "humanities", "courage"]
@@ -30,7 +30,7 @@
     "example": "Additionality means doing something that wouldn’t happen unless you are actually doing it.",
     "partOfSpeech": "noun",
     "oratorId": 24,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Talks on additionality and 10x ideas",
     "speech": "Moonshots and Additionality",
     "categories": ["tech", "inspirational", "legacy"]
@@ -78,7 +78,7 @@
     "example": "Transformative products and technologies are both our opportunity and our responsibility.",
     "partOfSpeech": "adjective",
     "oratorId": 24,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Google I/O Keynote on Moonshots",
     "speech": "Google I/O Keynote on Moonshots",
     "categories": ["tech", "inspirational", "legacy", "courage"]
@@ -90,7 +90,7 @@
     "example": "Foundational work imagines and creates the future, not merely optimizes the present.",
     "partOfSpeech": "adjective",
     "oratorId": 24,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Talks on long-term technology",
     "speech": "Moonshots and the Future",
     "categories": ["tech", "inspirational", "legacy"]
@@ -174,7 +174,7 @@
     "definition": "A firmly held belief or opinion.",
     "example": "Page's conviction: most companies fail because 'they usually miss the future.'",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": ["leadership", "courage"],
     "source": "Google I/O Keynote on Moonshots",
     "speech": "Google I/O Keynote on Moonshots"
@@ -186,7 +186,7 @@
     "definition": "The quality of being coherent and intelligible.",
     "example": "Page reduces strategy to clarity: 'Focus on the user and all else will follow.'",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": ["leadership", "humanities"],
     "source": "Google I/O Keynote on Moonshots",
     "speech": "Google I/O Keynote on Moonshots"
@@ -243,7 +243,7 @@
     "example": "Latency is not a detail; it is the difference between a tool people live in and a tool they tolerate.",
     "partOfSpeech": "noun",
     "oratorId": 24,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Google I/O Keynote on Moonshots",
     "speech": "Google I/O Keynote on Moonshots",
     "categories": [
@@ -303,7 +303,7 @@
     "example": "An idea is not finished until it is scalable past the team that invented it.",
     "partOfSpeech": "adjective",
     "oratorId": 24,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Google I/O Keynote on Moonshots",
     "speech": "Google I/O Keynote on Moonshots",
     "categories": [

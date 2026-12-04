@@ -162,7 +162,7 @@
     "example": "The man who can speak most eloquently on behalf of justice will be the true benefactor of his fellow citizens.",
     "partOfSpeech": "adverb",
     "oratorId": 4,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Panegyricus",
     "speech": "Panegyricus",
     "categories": [
@@ -177,7 +177,7 @@
     "example": "The man who can speak most eloquently on behalf of justice will be the true benefactor of his fellow citizens.",
     "partOfSpeech": "noun",
     "oratorId": 4,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Panegyricus",
     "speech": "Panegyricus",
     "categories": [
@@ -272,7 +272,7 @@
     "example": "To Nicocles counsels self mastery first: rule your desires before you rule a city.",
     "partOfSpeech": "noun",
     "oratorId": 4,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "To Nicocles",
     "speech": "To Nicocles (letter of advice to a ruler)",
     "categories": [
@@ -364,7 +364,7 @@
     "example": "We should not call those men happy who are proud and overbearing, but those who, while possessing the greatest goods, think modestly of themselves.",
     "partOfSpeech": "adjective",
     "oratorId": 4,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Panegyricus",
     "speech": "Antidosis (defense of his teaching)",
     "categories": [
@@ -394,7 +394,7 @@
     "example": "A precept of his school was that the orator must first be a good man.",
     "partOfSpeech": "noun",
     "oratorId": 4,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Antidosis",
     "speech": "Antidosis (defense of his teaching)",
     "categories": [
