@@ -6,7 +6,7 @@
     "example": "Ask not what your country can do for you; ask what you can do for your country.",
     "partOfSpeech": "noun",
     "oratorId": 10,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Inaugural Address",
     "speech": "Inaugural Address",
     "categories": [
@@ -71,7 +71,7 @@
     "example": "Those who make peaceful revolution impossible will make violent revolution inevitable.",
     "partOfSpeech": "adjective",
     "oratorId": 10,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Inaugural Address",
     "speech": "Inaugural Address",
     "categories": [
@@ -120,7 +120,7 @@
     "example": "What kind of peace do we seek? Not a Pax Americana enforced on the world by American weapons of war.",
     "partOfSpeech": "noun",
     "oratorId": 10,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "American University Commencement",
     "speech": "American University Commencement",
     "categories": [
@@ -298,7 +298,7 @@
     "example": "Today, in the world of freedom, the proudest boast is 'Ich bin ein Berliner.'",
     "partOfSpeech": "noun",
     "oratorId": 10,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Ich bin ein Berliner",
     "speech": "Ich bin ein Berliner",
     "categories": [
@@ -423,7 +423,7 @@
     "example": "Let every other power know that this hemisphere intends to remain the master of its own house.",
     "partOfSpeech": "noun",
     "oratorId": 10,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Inaugural Address",
     "speech": "Inaugural Address",
     "categories": [
@@ -438,7 +438,7 @@
     "example": "The energy, the faith, the devotion which we bring to this endeavor will light our country and all who serve it.",
     "partOfSpeech": "noun",
     "oratorId": 10,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Inaugural Address",
     "speech": "Inaugural Address",
     "categories": [
@@ -453,7 +453,7 @@
     "example": "To those nations who would make themselves our adversary, we offer not a pledge but a request: that both sides begin anew the quest for peace.",
     "partOfSpeech": "noun",
     "oratorId": 10,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Inaugural Address",
     "speech": "Inaugural Address",
     "categories": [

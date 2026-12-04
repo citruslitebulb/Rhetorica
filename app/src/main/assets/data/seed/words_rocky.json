@@ -18,7 +18,7 @@
     "example": "Perseverance is going one more round when you don’t think you can—that’s what makes all the difference.",
     "partOfSpeech": "noun",
     "oratorId": 31,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Rocky Balboa (2006)",
     "speech": "Rocky to his son Rocky Jr.",
     "categories": ["courage"]
@@ -78,7 +78,7 @@
     "example": "Adversity fills a mean, nasty world; it doesn’t care how tough you are—so you move forward anyway.",
     "partOfSpeech": "noun",
     "oratorId": 31,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Rocky Balboa (2006)",
     "speech": "Rocky to his son Rocky Jr.",
     "categories": ["courage"]
@@ -186,7 +186,7 @@
     "definition": "A firmly held belief or opinion.",
     "example": "Rocky's conviction is simple: 'It ain't about how hard you hit. It's about how hard you can get hit and keep moving forward.'",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": ["leadership", "courage", "humanities"],
     "source": "Rocky Balboa (2006)",
     "speech": "Rocky to his son Rocky Jr."
@@ -258,7 +258,7 @@
     "example": "Life throws a gauntlet, and the only answer he trusts is one more round.",
     "partOfSpeech": "noun",
     "oratorId": 31,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Keep Moving Forward",
     "speech": "Keep Moving Forward",
     "categories": [
@@ -318,7 +318,7 @@
     "example": "Valor is getting up when the crowd has already decided you are done.",
     "partOfSpeech": "noun",
     "oratorId": 31,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Keep Moving Forward",
     "speech": "Keep Moving Forward",
     "categories": [

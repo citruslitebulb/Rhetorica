@@ -22,7 +22,7 @@
     "example": "There is no path to peace. Peace is the path.",
     "partOfSpeech": "noun",
     "oratorId": 13,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Various",
     "speech": "Public addresses on non-violence",
     "categories": [
@@ -55,7 +55,7 @@
     "example": "You must be the change you wish to see in the world.",
     "partOfSpeech": "noun",
     "oratorId": 13,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Various (widely attributed)",
     "speech": "Public teachings",
     "categories": [
@@ -107,7 +107,7 @@
     "example": "Happiness is when what you think, what you say, and what you do are in harmony.",
     "partOfSpeech": "noun",
     "oratorId": 13,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Various writings",
     "speech": "On truth (satya) and integrity",
     "categories": [
@@ -139,7 +139,7 @@
     "example": "The future depends on what you do today.",
     "partOfSpeech": "noun",
     "oratorId": 13,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Various",
     "speech": "Public exhortations",
     "categories": [
@@ -188,7 +188,7 @@
     "example": "Truth is the hinge of On truth and courage: without it the rest is decoration.",
     "partOfSpeech": "noun",
     "oratorId": 13,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Various writings",
     "speech": "On truth and courage",
     "categories": [
@@ -236,7 +236,7 @@
     "example": "In the midst of darkness, light persists.",
     "partOfSpeech": "noun",
     "oratorId": 13,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Various",
     "speech": "On hope during the independence struggle",
     "categories": [
@@ -268,7 +268,7 @@
     "example": "A 'No' uttered from the deepest conviction is better than a 'Yes' merely uttered to please, or worse, to avoid trouble.",
     "partOfSpeech": "noun",
     "oratorId": 13,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Various writings",
     "speech": "On truth and courage",
     "categories": [
@@ -497,7 +497,7 @@
     "example": "A boycott of foreign cloth, he argued, was a moral act as well as an economic one.",
     "partOfSpeech": "noun",
     "oratorId": 13,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Quit India",
     "speech": "Quit India (excerpt themes)",
     "categories": [

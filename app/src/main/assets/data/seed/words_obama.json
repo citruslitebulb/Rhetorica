@@ -57,7 +57,7 @@
     "example": "The audacity of hope! In the end, that is God's greatest gift to us, the bedrock of this nation.",
     "partOfSpeech": "noun",
     "oratorId": 15,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "2004 Democratic National Convention Keynote",
     "speech": "Democratic National Convention Keynote Address",
     "categories": [
@@ -168,7 +168,7 @@
     "example": "Our journey has never been one of shortcuts or settling for less. It has not been the path for the fainthearted.",
     "partOfSpeech": "adjective",
     "oratorId": 15,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "2008 Victory Speech",
     "speech": "Election Night Victory Speech (Grant Park, Chicago)",
     "categories": [
@@ -264,7 +264,7 @@
     "example": "Hope is that thing inside us that insists, despite all the evidence to the contrary, that something better awaits us if we have the courage to reach for it.",
     "partOfSpeech": "noun",
     "oratorId": 15,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "2008 Democratic National Convention Acceptance Speech",
     "speech": "Democratic National Convention Acceptance",
     "categories": [
@@ -312,7 +312,7 @@
     "example": "Where we are met with cynicism and doubt, and those who tell us that we can't, we will respond with that timeless creed that sums up the spirit of a people: Yes we can.",
     "partOfSpeech": "noun",
     "oratorId": 15,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Democratic National Convention Keynote",
     "speech": "Democratic National Convention Keynote Address",
     "categories": [
@@ -387,7 +387,7 @@
     "example": "The long work of abolition was carried by people who whispered yes we can through the darkest nights.",
     "partOfSpeech": "noun",
     "oratorId": 15,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Yes We Can",
     "speech": "New Hampshire Primary Concession / 'Yes We Can' speech",
     "categories": [

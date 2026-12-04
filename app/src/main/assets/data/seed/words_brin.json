@@ -54,7 +54,7 @@
     "example": "Too many rules stifle innovation.",
     "partOfSpeech": "verb",
     "oratorId": 25,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Talks on culture and innovation",
     "speech": "Big Problems Philosophy",
     "categories": ["tech", "democracy"]
@@ -150,7 +150,7 @@
     "definition": "The occurrence of valuable discoveries by chance.",
     "example": "Great search preserves serendipity—the result you needed but did not know to name.",
     "partOfSpeech": "noun",
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Search philosophy",
     "speech": "Search talks",
     "categories": ["tech", "arts", "humanities"]
@@ -174,7 +174,7 @@
     "definition": "A firmly held belief or opinion.",
     "example": "Brin's conviction: Google should be 'the third half of your brain.'",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": ["leadership", "courage"],
     "source": "Talks on mission and ambition",
     "speech": "Big Problems Philosophy"
@@ -186,7 +186,7 @@
     "definition": "The quality of being coherent and intelligible.",
     "example": "Brin defines success with clarity: 'very innovative, very trusted and ethical.'",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": ["leadership", "humanities"],
     "source": "Talks on mission and ambition",
     "speech": "Big Problems Philosophy"
@@ -288,7 +288,7 @@
     "example": "The web is a repository no single library could have built, and it still needs a key.",
     "partOfSpeech": "noun",
     "oratorId": 25,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "On Organizing the World's Information",
     "speech": "On Organizing the World's Information",
     "categories": [
@@ -303,7 +303,7 @@
     "example": "An anomaly in the data is often the beginning of a better question.",
     "partOfSpeech": "noun",
     "oratorId": 25,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "On Organizing the World's Information",
     "speech": "On Organizing the World's Information",
     "categories": [
@@ -318,7 +318,7 @@
     "example": "Technology that only concentrates knowledge will force a harsher redistribution later.",
     "partOfSpeech": "noun",
     "oratorId": 25,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "On Organizing the World's Information",
     "speech": "On Organizing the World's Information",
     "categories": [
@@ -333,7 +333,7 @@
     "example": "Search is an inference about what a person meant, not a photocopy of the web.",
     "partOfSpeech": "noun",
     "oratorId": 25,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "On Organizing the World's Information",
     "speech": "On Organizing the World's Information",
     "categories": [

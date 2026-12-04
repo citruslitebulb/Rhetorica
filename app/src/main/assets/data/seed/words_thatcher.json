@@ -54,7 +54,7 @@
     "example": "There can be no liberty unless there is economic liberty.",
     "partOfSpeech": "noun",
     "oratorId": 14,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Various economic addresses",
     "speech": "Speeches on free markets",
     "categories": ["humanities", "democracy"]
@@ -78,7 +78,7 @@
     "example": "To cure the British disease with socialism was like trying to cure leukaemia with leeches.",
     "partOfSpeech": "noun",
     "oratorId": 14,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Speech to the Conservative Party Conference",
     "speech": "Conservative Party Conference",
     "categories": ["humanities", "inspirational", "legacy", "arts"]
@@ -114,7 +114,7 @@
     "example": "I am not a consensus politician. I am a conviction politician.",
     "partOfSpeech": "noun",
     "oratorId": 14,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Conservative Party Conference Speech",
     "speech": "The Lady's Not for Turning (themes)",
     "categories": ["leadership", "courage", "democracy"]
@@ -291,7 +291,7 @@
     "example": "I am extraordinarily patient, provided I get my own way in the end.",
     "partOfSpeech": "adverb",
     "oratorId": 14,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Multiple addresses",
     "speech": "The Lady's Not for Turning (themes)",
     "categories": [

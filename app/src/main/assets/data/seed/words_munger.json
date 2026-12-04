@@ -6,7 +6,7 @@
     "example": "If the facts don't hang together on a latticework of theory, you don't have them in a usable form.",
     "partOfSpeech": "noun",
     "oratorId": 56,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "A Lesson on Elementary, Worldly Wisdom",
     "speech": "Latticework of Models",
     "categories": [
@@ -51,7 +51,7 @@
     "example": "He went through life constantly practicing a multidisciplinary approach.",
     "partOfSpeech": "adjective",
     "oratorId": 56,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "USC Gould School of Law Commencement",
     "speech": "Many Disciplines",
     "categories": [
@@ -81,7 +81,7 @@
     "example": "Look and sift the world for a mispriced bet, and you can occasionally find one.",
     "partOfSpeech": "adjective",
     "oratorId": 56,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "A Lesson on Elementary, Worldly Wisdom",
     "speech": "The Art of Stock Picking",
     "categories": [
@@ -96,7 +96,7 @@
     "example": "The constant curse of scale is that it leads to big, dumb bureaucracy.",
     "partOfSpeech": "noun",
     "oratorId": 56,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "A Lesson on Elementary, Worldly Wisdom",
     "speech": "The Curse of Scale",
     "categories": [
@@ -126,7 +126,7 @@
     "example": "You want to be very careful with intense ideology. It presents a big danger for the only mind you're ever going to have.",
     "partOfSpeech": "noun",
     "oratorId": 56,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "USC Gould School of Law Commencement",
     "speech": "The Iron Prescription",
     "categories": [
@@ -171,7 +171,7 @@
     "example": "Sloth and unreliability will fail, whatever your other virtues.",
     "partOfSpeech": "noun",
     "oratorId": 56,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "USC Gould School of Law Commencement",
     "speech": "What Will Fail",
     "categories": [
@@ -186,7 +186,7 @@
     "example": "Engaging in routines that allow you to maintain objectivity are very helpful to cognition.",
     "partOfSpeech": "noun",
     "oratorId": 56,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "USC Gould School of Law Commencement",
     "speech": "Checklist Routines",
     "categories": [
@@ -231,7 +231,7 @@
     "example": "Envy, resentment, revenge, and self-pity are disastrous modes of thought.",
     "partOfSpeech": "noun",
     "oratorId": 56,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "USC Gould School of Law Commencement",
     "speech": "Disastrous Modes",
     "categories": [
@@ -276,7 +276,7 @@
     "example": "If it's a pure commodity like airline seats, you can understand why no one makes any money.",
     "partOfSpeech": "noun",
     "oratorId": 56,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "A Lesson on Elementary, Worldly Wisdom",
     "speech": "Competition",
     "categories": [
@@ -327,6 +327,66 @@
     "categories": [
       "tech",
       "leadership"
+    ]
+  },
+  {
+    "id": 71010,
+    "word": "lollapalooza",
+    "definition": "An outsized effect that appears only when several forces combine.",
+    "example": "The fifth helpful notion is that really big effects, lollapalooza effects, will often come only from large combinations of factors.",
+    "partOfSpeech": "noun",
+    "oratorId": 56,
+    "complexity": "advanced",
+    "source": "Practical Thought About Practical Thought?",
+    "speech": "Practical Thought About Practical Thought?",
+    "categories": [
+      "leadership",
+      "humanities"
+    ]
+  },
+  {
+    "id": 71011,
+    "word": "rustic",
+    "definition": "A plain country person; someone who thinks in simple, practical terms.",
+    "example": "You must also think in reverse, much like the rustic who wanted to know where he was going to die so that he'd never go there.",
+    "partOfSpeech": "noun",
+    "oratorId": 56,
+    "complexity": "advanced",
+    "source": "Practical Thought About Practical Thought?",
+    "speech": "Practical Thought About Practical Thought?",
+    "categories": [
+      "humanities",
+      "leadership"
+    ]
+  },
+  {
+    "id": 71012,
+    "word": "assimilate",
+    "definition": "To absorb something and make it part of a larger whole.",
+    "example": "Over 150 years, we must cause a new-beverage market to assimilate about one-fourth of the world's water ingestion.",
+    "partOfSpeech": "verb",
+    "oratorId": 56,
+    "complexity": "advanced",
+    "source": "Practical Thought About Practical Thought?",
+    "speech": "Practical Thought About Practical Thought?",
+    "categories": [
+      "leadership",
+      "humanities"
+    ]
+  },
+  {
+    "id": 71013,
+    "word": "autocatalytic",
+    "definition": "Self-reinforcing, so that the result speeds up its own production.",
+    "example": "Therefore, we are going to start something like an autocatalytic reaction in chemistry, precisely the sort of multi-factor triggered lollapalooza effect we need.",
+    "partOfSpeech": "adjective",
+    "oratorId": 56,
+    "complexity": "advanced",
+    "source": "Practical Thought About Practical Thought?",
+    "speech": "Practical Thought About Practical Thought?",
+    "categories": [
+      "leadership",
+      "tech"
     ]
   }
 ]

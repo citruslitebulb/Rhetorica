@@ -36,7 +36,7 @@
     "example": "Status is your place in the social hierarchy.",
     "partOfSpeech": "noun",
     "oratorId": 61,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "How to Get Rich (without getting lucky)",
     "speech": "Seek Wealth",
     "categories": [
@@ -111,7 +111,7 @@
     "example": "Arm yourself with specific knowledge, accountability, and leverage.",
     "partOfSpeech": "noun",
     "oratorId": 61,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "How to Get Rich (without getting lucky)",
     "speech": "Accountability",
     "categories": [
@@ -126,7 +126,7 @@
     "example": "Code and media are permissionless leverage. They're the leverage behind the newly rich.",
     "partOfSpeech": "adjective",
     "oratorId": 61,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "How to Get Rich (without getting lucky)",
     "speech": "Permissionless Leverage",
     "categories": [
@@ -156,7 +156,7 @@
     "example": "Leverage is a force multiplier for your judgment.",
     "partOfSpeech": "noun",
     "oratorId": 61,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "How to Get Rich (without getting lucky)",
     "speech": "Judgment",
     "categories": [
@@ -186,7 +186,7 @@
     "example": "Play iterated games. All the returns in life, whether in wealth, relationships, or knowledge, come from compound interest.",
     "partOfSpeech": "adjective",
     "oratorId": 61,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "How to Get Rich (without getting lucky)",
     "speech": "Long Term Games",
     "categories": [
@@ -231,7 +231,7 @@
     "example": "When specific knowledge is taught, it's through apprenticeships, not schools.",
     "partOfSpeech": "noun",
     "oratorId": 61,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "How to Get Rich (without getting lucky)",
     "speech": "Specific Knowledge",
     "categories": [
@@ -297,6 +297,80 @@
     "categories": [
       "inspirational",
       "humanities"
+    ]
+  },
+  {
+    "id": 71014,
+    "word": "devolve",
+    "definition": "To sink or pass down into a lesser form.",
+    "example": "So really, your returns just devolve into your cost of training plus the return on investment on that training.",
+    "partOfSpeech": "verb",
+    "oratorId": 61,
+    "complexity": "advanced",
+    "source": "How to Get Rich",
+    "speech": "How to Get Rich",
+    "categories": [
+      "leadership",
+      "tech"
+    ]
+  },
+  {
+    "id": 71015,
+    "word": "innate",
+    "definition": "Inborn, rather than acquired by training.",
+    "example": "Specific knowledge is found much more by pursuing your innate talents, your genuine curiosity, and your passion.",
+    "partOfSpeech": "adjective",
+    "oratorId": 61,
+    "complexity": "advanced",
+    "source": "How to Get Rich",
+    "speech": "How to Get Rich",
+    "categories": [
+      "leadership",
+      "humanities"
+    ]
+  },
+  {
+    "id": 71016,
+    "word": "formidable",
+    "definition": "Inspiring respect because of impressive strength or skill.",
+    "example": "Well, if they were already a formidable salesperson who had great salesmanship to begin with, then the psychology degree is leveraged.",
+    "partOfSpeech": "adjective",
+    "oratorId": 61,
+    "complexity": "advanced",
+    "source": "How to Get Rich",
+    "speech": "How to Get Rich",
+    "categories": [
+      "leadership"
+    ]
+  },
+  {
+    "id": 71017,
+    "word": "externalities",
+    "definition": "Costs or effects of a trade that fall on people who are not parties to it.",
+    "example": "It gets hijacked by improper pricing of externalities.",
+    "partOfSpeech": "noun",
+    "oratorId": 61,
+    "complexity": "advanced",
+    "source": "How to Get Rich",
+    "speech": "How to Get Rich",
+    "categories": [
+      "leadership",
+      "tech"
+    ]
+  },
+  {
+    "id": 71018,
+    "word": "pithy",
+    "definition": "Brief and full of meaning.",
+    "example": "They say like, well, how do I get good at being pithy and selling ideas?",
+    "partOfSpeech": "adjective",
+    "oratorId": 61,
+    "complexity": "advanced",
+    "source": "How to Get Rich",
+    "speech": "How to Get Rich",
+    "categories": [
+      "arts",
+      "leadership"
     ]
   }
 ]

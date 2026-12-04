@@ -21,7 +21,7 @@
     "example": "The future of humanity is going to bifurcate in two directions: Either it's going to become multiplanetary...",
     "partOfSpeech": "adjective",
     "oratorId": 22,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Making Life Multiplanetary",
     "speech": "Making Life Multiplanetary",
     "categories": [
@@ -147,7 +147,7 @@
     "example": "Mars colonization needs a rocketry breakthrough: rapid and complete reusability if humanity is to become multi-planetary.",
     "partOfSpeech": "noun",
     "oratorId": 22,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Making Life Multiplanetary",
     "speech": "Making Life Multiplanetary",
     "categories": [
@@ -178,7 +178,7 @@
     "definition": "The ability of a system (e.g. rockets) to be used again after recovery.",
     "example": "Without reusability, spaceflight remains a fireworks show priced for nations alone.",
     "partOfSpeech": "noun",
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Starship updates",
     "speech": "Starship Update",
     "categories": [
@@ -238,7 +238,7 @@
     "definition": "A firmly held belief or opinion.",
     "example": "Musk's conviction is absolute: 'When something is important enough, you do it even if the odds are not in your favor.'",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": [
       "leadership",
       "courage"
@@ -269,7 +269,7 @@
     "example": "You need to be able to produce propellant on the surface of Mars.",
     "partOfSpeech": "noun",
     "oratorId": 22,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Making Life Multiplanetary",
     "speech": "Making Life Multiplanetary",
     "categories": [
@@ -314,7 +314,7 @@
     "example": "The thing that makes a city on Mars possible is that it is self-sustaining.",
     "partOfSpeech": "adjective",
     "oratorId": 22,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Making Life Multiplanetary",
     "speech": "Making Life Multiplanetary",
     "categories": [
@@ -329,7 +329,7 @@
     "example": "He frames extinction risk as existential, not as a branding exercise.",
     "partOfSpeech": "adjective",
     "oratorId": 22,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Making Life Multiplanetary",
     "speech": "Making Life Multiplanetary",
     "categories": [
@@ -344,7 +344,7 @@
     "example": "Thermodynamics, not a press release, sets the limit on what a rocket or a battery can do.",
     "partOfSpeech": "noun",
     "oratorId": 22,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Making Life Multiplanetary",
     "speech": "Making Life Multiplanetary",
     "categories": [
@@ -359,7 +359,7 @@
     "example": "Redundancy in life support is not waste; it is how a crew survives when one part fails.",
     "partOfSpeech": "noun",
     "oratorId": 22,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Making Life Multiplanetary",
     "speech": "Making Life Multiplanetary",
     "categories": [
@@ -374,7 +374,7 @@
     "example": "An exponential drop in launch cost, he argues, is what makes a multiplanetary species more than a slogan.",
     "partOfSpeech": "adjective",
     "oratorId": 22,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Making Life Multiplanetary",
     "speech": "Making Life Multiplanetary",
     "categories": [
@@ -404,7 +404,7 @@
     "example": "A plan that violates physics is infeasible, however inspiring the rendering.",
     "partOfSpeech": "adjective",
     "oratorId": 22,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Making Life Multiplanetary",
     "speech": "Making Life Multiplanetary",
     "categories": [

@@ -18,7 +18,7 @@
     "example": "The point of good persuasion is for the prospect to feel understood.",
     "partOfSpeech": "noun",
     "oratorId": 55,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "$100M Offers",
     "speech": "Finding the Right Market",
     "categories": ["leadership", "humanities", "inspirational"]
@@ -66,7 +66,7 @@
     "example": "Increase the perceived likelihood of achievement and the offer grows more valuable.",
     "partOfSpeech": "adjective",
     "oratorId": 55,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "$100M Offers",
     "speech": "The Value Equation",
     "categories": ["tech", "humanities"]
@@ -102,7 +102,7 @@
     "example": "The best companies make the path immediate, seamless, and effortless.",
     "partOfSpeech": "adjective",
     "oratorId": 55,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "$100M Offers",
     "speech": "The Value Equation",
     "categories": ["tech", "leadership"]
@@ -186,7 +186,7 @@
     "example": "Do so many repetitions that it would be unreasonable not to be successful.",
     "partOfSpeech": "adjective",
     "oratorId": 55,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Make Failure Unreasonable",
     "speech": "Make Failure Unreasonable",
     "categories": ["inspirational", "courage"]
@@ -198,7 +198,7 @@
     "example": "If you have a commodity offer, you will compete on price.",
     "partOfSpeech": "noun",
     "oratorId": 55,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "$100M Offers",
     "speech": "Grand Slam Offers",
     "categories": ["tech", "leadership"]
@@ -210,7 +210,7 @@
     "example": "When you raise your prices, you multiply your margin because you have money left to invest.",
     "partOfSpeech": "noun",
     "oratorId": 55,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "$100M Offers",
     "speech": "Virtuous Cycle of Price",
     "categories": ["tech", "leadership"]
@@ -222,7 +222,7 @@
     "example": "Experience is what gives you the conviction to ask for someone's entire year's salary as payment.",
     "partOfSpeech": "noun",
     "oratorId": 55,
-    "complexity": "advanced",
+    "complexity": "basic",
     "source": "$100M Offers",
     "speech": "Virtuous Cycle of Price",
     "categories": ["leadership", "courage", "inspirational"]
@@ -234,7 +234,7 @@
     "example": "The higher the price, the more allure your product or service has.",
     "partOfSpeech": "noun",
     "oratorId": 55,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "$100M Offers",
     "speech": "Higher Price Means Higher Value",
     "categories": ["tech", "arts"]
@@ -246,7 +246,7 @@
     "example": "In that new perceived marketplace, you are a monopoly and can make monopoly profits.",
     "partOfSpeech": "noun",
     "oratorId": 55,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "$100M Offers",
     "speech": "Higher Price Means Higher Value",
     "categories": ["tech", "leadership", "legacy"]
@@ -270,7 +270,7 @@
     "example": "Raising the price and reinvesting in the buyer is the virtuous cycle of price.",
     "partOfSpeech": "adjective",
     "oratorId": 55,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "$100M Offers",
     "speech": "Virtuous Cycle of Price",
     "categories": ["leadership", "legacy", "inspirational"]
@@ -282,7 +282,7 @@
     "example": "A Grand Slam Offer forces a prospect to assess the value of your differentiated product.",
     "partOfSpeech": "adjective",
     "oratorId": 55,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "$100M Offers",
     "speech": "Grand Slam Offers",
     "categories": ["tech", "leadership"]

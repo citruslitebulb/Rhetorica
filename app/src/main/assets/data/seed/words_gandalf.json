@@ -30,7 +30,7 @@
     "example": "Courage is found in unlikely places.",
     "partOfSpeech": "noun",
     "oratorId": 29,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "The Lord of the Rings: The Two Towers",
     "speech": "The White Rider",
     "categories": ["courage", "humanities", "inspirational"]
@@ -66,7 +66,7 @@
     "example": "There is only one Lord of the Ring, only one who can bend it to his will. And he does not share power.",
     "partOfSpeech": "noun",
     "oratorId": 29,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "The Lord of the Rings: The Fellowship of the Ring",
     "speech": "The Shadow of the Past",
     "categories": ["leadership", "humanities", "courage"]
@@ -78,7 +78,7 @@
     "example": "Hope remains even when the world is full of peril and many dark places—still there is much that is fair.",
     "partOfSpeech": "noun",
     "oratorId": 29,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "The Lord of the Rings: The Two Towers",
     "speech": "The White Rider",
     "categories": ["inspirational", "humanities", "courage"]
@@ -90,7 +90,7 @@
     "example": "Agency is the choice before us: all we have to decide is what to do with the time that is given us.",
     "partOfSpeech": "noun",
     "oratorId": 29,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "The Lord of the Rings: The Fellowship of the Ring",
     "speech": "The Shadow of the Past",
     "categories": ["humanities", "courage", "inspirational"]
@@ -174,7 +174,7 @@
     "definition": "A firmly held belief or opinion.",
     "example": "Gandalf's conviction holds the Bridge of Khazad-dûm: 'You shall not pass!'",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": ["leadership", "courage"],
     "source": "The Lord of the Rings: The Fellowship of the Ring",
     "speech": "The Shadow of the Past"
@@ -186,7 +186,7 @@
     "definition": "The quality of being coherent and intelligible.",
     "example": "Gandalf speaks with clarity even to kings: 'All we have to decide is what to do with the time that is given us.'",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": ["leadership", "humanities"],
     "source": "The Lord of the Rings: The Fellowship of the Ring",
     "speech": "The Shadow of the Past"
@@ -243,7 +243,7 @@
     "example": "Muster what courage you have left, he tells the small, and spend it on the next step.",
     "partOfSpeech": "verb",
     "oratorId": 29,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "All We Have to Decide",
     "speech": "All We Have to Decide",
     "categories": [
@@ -258,7 +258,7 @@
     "example": "He does not mock the plight of the weak; he asks them not to abandon one another inside it.",
     "partOfSpeech": "noun",
     "oratorId": 29,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "All We Have to Decide",
     "speech": "All We Have to Decide",
     "categories": [
@@ -273,7 +273,7 @@
     "example": "Wrath is a fire he has seen consume wiser beings than hobbits.",
     "partOfSpeech": "noun",
     "oratorId": 29,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "All We Have to Decide",
     "speech": "All We Have to Decide",
     "categories": [
@@ -288,7 +288,7 @@
     "example": "Foresight showed him the shadow, and still he bet on mercy.",
     "partOfSpeech": "noun",
     "oratorId": 29,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "All We Have to Decide",
     "speech": "All We Have to Decide",
     "categories": [
@@ -303,7 +303,7 @@
     "example": "The errand is not glorious. It is necessary, and that is enough.",
     "partOfSpeech": "noun",
     "oratorId": 29,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "All We Have to Decide",
     "speech": "All We Have to Decide",
     "categories": [
@@ -333,7 +333,7 @@
     "example": "Valor, in his mouth, is not a noise. It is a small person who does not turn around.",
     "partOfSpeech": "noun",
     "oratorId": 29,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "All We Have to Decide",
     "speech": "All We Have to Decide",
     "categories": [

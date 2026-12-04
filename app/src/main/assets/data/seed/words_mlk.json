@@ -6,7 +6,7 @@
     "example": "I have a dream that one day this nation will rise up and live out the true meaning of its creed: 'We hold these truths to be self-evident, that all men are created equal.'",
     "partOfSpeech": "noun",
     "oratorId": 9,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "I Have a Dream",
     "speech": "I Have a Dream (March on Washington)",
     "categories": ["humanities", "inspirational", "legacy", "courage", "arts"]
@@ -162,7 +162,7 @@
     "example": "We will not be satisfied until justice rolls down like waters and righteousness like a mighty stream.",
     "partOfSpeech": "noun",
     "oratorId": 9,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "I Have a Dream",
     "speech": "I Have a Dream",
     "categories": ["democracy", "humanities", "courage"]
@@ -234,7 +234,7 @@
     "example": "We must accept finite disappointment, but never lose infinite hope.",
     "partOfSpeech": "noun",
     "oratorId": 9,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Strength to Love",
     "speech": "Various sermons compiled in Strength to Love",
     "categories": ["arts", "humanities", "legacy"]
@@ -270,7 +270,7 @@
     "example": "I have a dream that one day this nation will rise up and live out the true meaning of its creed: We hold these truths to be self-evident, that all men are created equal.",
     "partOfSpeech": "adjective",
     "oratorId": 9,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "I Have a Dream",
     "speech": "I Have a Dream",
     "categories": [
@@ -300,7 +300,7 @@
     "example": "We are caught in an inescapable network of mutuality, tied in a single garment of destiny.",
     "partOfSpeech": "adjective",
     "oratorId": 9,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Letter from Birmingham Jail",
     "speech": "Letter from Birmingham Jail (written during imprisonment)",
     "categories": [
@@ -315,7 +315,7 @@
     "example": "I have a dream that one day even the state of Mississippi, a state sweltering with the heat of injustice, will be transformed into an oasis of freedom and justice.",
     "partOfSpeech": "adjective",
     "oratorId": 9,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "I Have a Dream",
     "speech": "I Have a Dream",
     "categories": [
@@ -375,7 +375,7 @@
     "example": "Justice must not languish, he said, while the nation asks the injured to wait.",
     "partOfSpeech": "verb",
     "oratorId": 9,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "I Have a Dream",
     "speech": "I Have a Dream",
     "categories": [

@@ -1,3 +1,4 @@
+import { complexityFromStorage, complexityToStorage, matchesComplexity, type ComplexityTier } from '../lib/complexity';
 import { dayOfYear } from '../lib/format';
 import type { StudyPreferences } from '../storage/preferences';
 import type { Word } from '../types';
@@ -31,6 +32,7 @@ export function poolKey(
   favoriteOratorIds: readonly number[] = [],
   includeLiterary = false,
   includeFictional = false,
+  tiers: ReadonlySet<ComplexityTier> = new Set(),
 ): string {
   const catalog = `lit:${includeLiterary ? 1 : 0}|fic:${includeFictional ? 1 : 0}`;
   const base =
@@ -39,7 +41,9 @@ export function poolKey(
       : favoriteOratorIds.length > 0
         ? `favorites:${[...favoriteOratorIds].sort((a, b) => a - b).join(',')}`
         : 'all';
-  return `${base}|${catalog}`;
+  const key = `${base}|${catalog}`;
+  // Any level keeps the historical key so an untouched setting does not restart the cycle.
+  return tiers.size === 0 ? key : `${key}|cx:${complexityToStorage(tiers)}`;
 }
 
 export function dayOffset(poolSize: number, day: number): number {
@@ -52,19 +56,26 @@ export function wordPool(
   oratorId: number | null,
   favoriteOratorIds: readonly number[] = [],
   visibleOratorIds: ReadonlySet<number> | null = null,
+  tiers: ReadonlySet<ComplexityTier> = new Set(),
 ): Word[] {
   const catalogScoped =
     visibleOratorIds == null ? allWords.slice() : allWords.filter((word) => visibleOratorIds.has(word.oratorId));
-  if (oratorId != null) return catalogScoped.filter((word) => word.oratorId === oratorId);
-  if (favoriteOratorIds.length === 0) return catalogScoped;
-  const allowed = new Set(favoriteOratorIds);
-  return catalogScoped.filter((word) => allowed.has(word.oratorId));
+  const oratorScoped =
+    oratorId != null
+      ? catalogScoped.filter((word) => word.oratorId === oratorId)
+      : favoriteOratorIds.length === 0
+        ? catalogScoped
+        : catalogScoped.filter((word) => new Set(favoriteOratorIds).has(word.oratorId));
+  if (tiers.size === 0) return oratorScoped;
+  return oratorScoped.filter((word) => matchesComplexity(word.complexity, tiers));
 }
 
 /**
  * Prefer words not yet shown in this cycle. A repeated headword from another
  * orator counts as shown. Intermediate and advanced words lead; basic words
- * wait at the tail. The index inside the working set follows the calendar day.
+ * wait at the tail. An empty complexity set is Any level. A selected set is
+ * the union of those tiers, and Basic also includes the seed value beginner.
+ * The index inside the working set follows the calendar day.
  */
 export function selectUnseen(
   allWords: readonly Word[],
@@ -73,8 +84,9 @@ export function selectUnseen(
   day: number,
   favoriteOratorIds: readonly number[] = [],
   visibleOratorIds: ReadonlySet<number> | null = null,
+  tiers: ReadonlySet<ComplexityTier> = new Set(),
 ): WotdPick {
-  const candidates = wordPool(allWords, oratorId, favoriteOratorIds, visibleOratorIds);
+  const candidates = wordPool(allWords, oratorId, favoriteOratorIds, visibleOratorIds, tiers);
   if (candidates.length === 0) return { word: null, shownIds: [], cycleReset: false };
 
   const shownHeadwords = new Set(
@@ -114,16 +126,19 @@ export function ensureWordOfDay(
   const oratorId = resolveOratorId(preferences.selectedOratorId, preferences.rotateThroughAll, visible);
   const favorites =
     oratorId == null ? preferences.favoriteOratorIds.filter((id) => visible.has(id)) : [];
-  const key = poolKey(oratorId, favorites, preferences.includeLiterary, preferences.includeFictional);
+  const tiers = complexityFromStorage(preferences.wordComplexity);
+  const key = poolKey(oratorId, favorites, preferences.includeLiterary, preferences.includeFictional, tiers);
   const byId = new Map(allWords.map((word) => [word.id, word]));
 
   if (preferences.todaysWotdDate === today && preferences.todaysWotdId != null && preferences.shownWotdPoolKey === key) {
     const existing = byId.get(preferences.todaysWotdId);
-    if (existing) return { word: existing, preferences, changed: false };
+    if (existing && matchesComplexity(existing.complexity, tiers)) {
+      return { word: existing, preferences, changed: false };
+    }
   }
 
   const shown = preferences.shownWotdPoolKey === key ? new Set(preferences.shownWotdIds) : new Set<number>();
-  const pick = selectUnseen(allWords, oratorId, shown, day, favorites, visible);
+  const pick = selectUnseen(allWords, oratorId, shown, day, favorites, visible, tiers);
   if (!pick.word) return { word: null, preferences, changed: false };
   return {
     word: pick.word,

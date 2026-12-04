@@ -6,7 +6,7 @@
     "definition": "Freedom from arbitrary control; a political and personal good.",
     "example": "They who can give up essential liberty to obtain a little temporary safety deserve neither liberty nor safety.",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Reply to the Governor / Pennsylvania Assembly",
     "speech": "On liberty and safety",
     "categories": [
@@ -83,7 +83,7 @@
     "definition": "Careful and persistent work or effort.",
     "example": "Diligence is the mother of good luck.",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Poor Richard's Almanack",
     "speech": "Poor Richard",
     "categories": [
@@ -114,7 +114,7 @@
     "definition": "The fundamental law of a political body.",
     "example": "I agree to this Constitution with all its faults, if they are such; because I think a general government necessary for us.",
     "partOfSpeech": "noun",
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Speech at the Constitutional Convention",
     "speech": "Closing Speech at the Constitutional Convention",
     "categories": [
@@ -253,7 +253,7 @@
     "example": "Poor Richard made the aphorism an American art: 'Early to bed and early to rise makes a man healthy, wealthy, and wise.'",
     "partOfSpeech": "noun",
     "oratorId": 47,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Poor Richard's Almanack",
     "speech": "Poor Richard",
     "categories": [
@@ -360,7 +360,7 @@
     "example": "He asked the Convention for a little prudence about its own infallibility.",
     "partOfSpeech": "noun",
     "oratorId": 47,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Closing Speech at the Constitutional Convention",
     "speech": "Closing Speech at the Constitutional Convention",
     "categories": [
@@ -375,7 +375,7 @@
     "example": "A maxim is useful only if you are willing to live inside it on an ordinary Tuesday.",
     "partOfSpeech": "noun",
     "oratorId": 47,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Poor Richard",
     "speech": "Closing Speech at the Constitutional Convention",
     "categories": [
@@ -390,7 +390,7 @@
     "example": "Temperance was one of the virtues he charted for himself, and one he kept having to begin again.",
     "partOfSpeech": "noun",
     "oratorId": 47,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Poor Richard",
     "speech": "Closing Speech at the Constitutional Convention",
     "categories": [
@@ -405,7 +405,7 @@
     "example": "Ingenuity in a constitution, he suggested, matters less than a people willing to keep it.",
     "partOfSpeech": "noun",
     "oratorId": 47,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Closing Speech at the Constitutional Convention",
     "speech": "Closing Speech at the Constitutional Convention",
     "categories": [

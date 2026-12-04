@@ -6,7 +6,7 @@
     "example": "The only thing we have to fear is fear itself — nameless, unreasoning, unjustified terror which paralyzes needed efforts to convert retreat into advance.",
     "partOfSpeech": "noun",
     "oratorId": 11,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "First Inaugural Address",
     "speech": "First Inaugural Address",
     "categories": [
@@ -38,7 +38,7 @@
     "example": "The only thing we have to fear is fear itself — nameless, unreasoning, unjustified terror which paralyzes needed efforts to convert retreat into advance.",
     "partOfSpeech": "verb",
     "oratorId": 11,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "First Inaugural Address",
     "speech": "First Inaugural Address",
     "categories": [
@@ -116,7 +116,7 @@
     "example": "We look forward to a world founded upon four essential human freedoms.",
     "partOfSpeech": "noun",
     "oratorId": 11,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Four Freedoms Speech",
     "speech": "State of the Union Address (Four Freedoms)",
     "categories": [
@@ -177,7 +177,7 @@
     "example": "No man can tame a tiger into a kitten by stroking it. There can be no appeasement with ruthlessness.",
     "partOfSpeech": "noun",
     "oratorId": 11,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Arsenal of Democracy Fireside Chat",
     "speech": "Arsenal of Democracy Fireside Chat",
     "categories": [
@@ -225,7 +225,7 @@
     "example": "Happiness lies not in the mere possession of money; it lies in the joy of achievement, in the thrill of creative effort.",
     "partOfSpeech": "noun",
     "oratorId": 11,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "First Inaugural Address",
     "speech": "First Inaugural Address",
     "categories": [
@@ -257,7 +257,7 @@
     "example": "FDR's Fourth Inaugural preaches interdependence: 'we cannot live alone, at peace.'",
     "partOfSpeech": "noun",
     "oratorId": 11,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Fourth Inaugural Address",
     "speech": "Fourth Inaugural Address",
     "categories": [
@@ -411,7 +411,7 @@
     "example": "Government of all kinds is faced by serious curtailment of income; the means of exchange are frozen in the currents of trade.",
     "partOfSpeech": "noun",
     "oratorId": 11,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "First Inaugural Address",
     "speech": "First Inaugural Address",
     "categories": [
@@ -426,7 +426,7 @@
     "example": "We can be citizens of the world, members of the human community, without giving our allegiance as a nation to any master but the people of the United States.",
     "partOfSpeech": "noun",
     "oratorId": 11,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Fourth Inaugural Address",
     "speech": "Fourth Inaugural Address",
     "categories": [
@@ -456,7 +456,7 @@
     "example": "He rejected any expedient that would purchase quiet by abandoning nations already under attack.",
     "partOfSpeech": "noun",
     "oratorId": 11,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Arsenal of Democracy",
     "speech": "Arsenal of Democracy Fireside Chat",
     "categories": [

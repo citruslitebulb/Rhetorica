@@ -54,7 +54,7 @@
     "example": "Previous generations fought for the vote and civil rights. They had the New Deal and Great Society. And now it's time for our generation to define a new social contract.",
     "partOfSpeech": "noun",
     "oratorId": 23,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Harvard University Commencement Address",
     "speech": "Harvard Commencement Address",
     "categories": ["democracy", "leadership", "inspirational", "humanities"]
@@ -150,7 +150,7 @@
     "definition": "A firmly held belief or opinion.",
     "example": "Zuckerberg's conviction built Meta: 'Move fast and break things. Unless you are breaking stuff, you are not moving fast enough.'",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": ["leadership", "courage"],
     "source": "Harvard University Commencement Address",
     "speech": "Harvard Commencement Address"
@@ -162,7 +162,7 @@
     "definition": "The quality of being coherent and intelligible.",
     "example": "Zuckerberg preaches clarity of purpose: 'Purpose is that feeling that you are part of something bigger than yourself.'",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": ["leadership", "humanities"],
     "source": "Harvard University Commencement Address",
     "speech": "Harvard Commencement Address"
@@ -229,7 +229,7 @@
     "example": "Algorithmic ranking can amplify a rumor as easily as a birthday, and the designer owns that mechanic.",
     "partOfSpeech": "adjective",
     "oratorId": 23,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Harvard Commencement Address",
     "speech": "Harvard Commencement Address",
     "categories": [
@@ -259,7 +259,7 @@
     "example": "Platform governance, he has had to argue, is now a civic problem, not only a product problem.",
     "partOfSpeech": "noun",
     "oratorId": 23,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Harvard Commencement Address",
     "speech": "Harvard Commencement Address",
     "categories": [
@@ -274,7 +274,7 @@
     "example": "Inadvertent amplification of a lie can do damage no one in the room meant to cause.",
     "partOfSpeech": "adjective",
     "oratorId": 23,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Harvard Commencement Address",
     "speech": "Harvard Commencement Address",
     "categories": [
@@ -289,7 +289,7 @@
     "example": "Virality is not a moral category; it is a mechanic, and mechanics can be redesigned.",
     "partOfSpeech": "noun",
     "oratorId": 23,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Harvard Commencement Address",
     "speech": "Harvard Commencement Address",
     "categories": [
@@ -334,7 +334,7 @@
     "example": "Content moderation at global scale forces choices that no single culture will call neutral.",
     "partOfSpeech": "noun",
     "oratorId": 23,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Harvard Commencement Address",
     "speech": "Harvard Commencement Address",
     "categories": [

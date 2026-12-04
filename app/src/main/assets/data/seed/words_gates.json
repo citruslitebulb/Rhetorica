@@ -6,7 +6,7 @@
     "example": "Humanity's greatest advances are not in its discoveries, but in how those discoveries are applied to reduce inequity.",
     "partOfSpeech": "noun",
     "oratorId": 20,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Harvard University Commencement Address",
     "speech": "Harvard Commencement Address",
     "categories": ["legacy", "leadership", "courage", "democracy"]
@@ -18,7 +18,7 @@
     "example": "I left Harvard unaware of the world’s disparity—the appalling gaps of health and wealth I would later work to close.",
     "partOfSpeech": "noun",
     "oratorId": 20,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Harvard University Commencement Address",
     "speech": "Harvard Commencement Address",
     "categories": ["legacy", "democracy"]
@@ -42,7 +42,7 @@
     "example": "Philanthropy asks what those of us with talent, privilege, and opportunity will give back.",
     "partOfSpeech": "noun",
     "oratorId": 20,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Harvard University Commencement Address",
     "speech": "Harvard Commencement Address",
     "categories": ["legacy", "leadership"]
@@ -54,7 +54,7 @@
     "example": "Creative capitalism is about making the market work for the poor as well as the rich.",
     "partOfSpeech": "noun",
     "oratorId": 20,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "World Economic Forum and Harvard speech",
     "speech": "Creative Capitalism",
     "categories": ["legacy", "tech"]
@@ -102,7 +102,7 @@
     "definition": "Fairness in outcomes and access, not merely equal treatment on paper.",
     "example": "Philanthropy without equity still leaves the poorest waiting at the back of the line for breakthroughs.",
     "partOfSpeech": "noun",
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Gates Foundation talks",
     "speech": "Global health addresses",
     "categories": ["legacy", "humanities", "inspirational", "democracy"]
@@ -174,7 +174,7 @@
     "definition": "A firmly held belief or opinion.",
     "example": "Gates states his conviction plainly: 'We always overestimate the change that will occur in the next two years and underestimate the change that will occur in the next ten.'",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": ["leadership", "courage"],
     "source": "Harvard University Commencement Address",
     "speech": "Harvard Commencement Address"
@@ -186,7 +186,7 @@
     "definition": "The quality of being coherent and intelligible.",
     "example": "Gates insists on clarity about what works: 'Treatment without prevention is simply unsustainable.'",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": ["leadership", "humanities"],
     "source": "Harvard University Commencement Address",
     "speech": "Harvard Commencement Address"
@@ -198,7 +198,7 @@
     "example": "I left Harvard with no real awareness of the awful inequities in the world — the appalling disparities of health, and wealth, and opportunity.",
     "partOfSpeech": "noun",
     "oratorId": 20,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Harvard Commencement Address",
     "speech": "Harvard Commencement Address",
     "categories": [
@@ -213,7 +213,7 @@
     "example": "The appalling disparities of health, and wealth, and opportunity condemn millions of people to lives of despair.",
     "partOfSpeech": "adjective",
     "oratorId": 20,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Harvard Commencement Address",
     "speech": "Harvard Commencement Address",
     "categories": [
@@ -228,7 +228,7 @@
     "example": "He told the graduates that pessimism about disease and poverty is a moral failure we can no longer afford.",
     "partOfSpeech": "noun",
     "oratorId": 20,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Harvard Commencement Address",
     "speech": "Harvard Commencement Address",
     "categories": [

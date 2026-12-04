@@ -6,7 +6,7 @@
     "example": "The impediment to action advances action. What stands in the way becomes the way.",
     "partOfSpeech": "noun",
     "oratorId": 28,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Meditations",
     "speech": "Book V",
     "categories": ["humanities", "courage", "inspirational"]
@@ -214,7 +214,7 @@
     "example": "Meditations admires a polity built on parity: equal rights and equal freedom of speech for all.",
     "partOfSpeech": "noun",
     "oratorId": 28,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Meditations",
     "speech": "Meditations",
     "categories": [
@@ -305,7 +305,7 @@
     "example": "Externals can be taken. Your response to them cannot, unless you hand it over.",
     "partOfSpeech": "noun",
     "oratorId": 28,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Meditations",
     "speech": "You Have Power Over Your Mind",
     "categories": [

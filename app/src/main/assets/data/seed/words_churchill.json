@@ -30,7 +30,7 @@
     "example": "Blood, toil, tears and sweat named the price; fortitude named the character that would pay it.",
     "partOfSpeech": "noun",
     "oratorId": 8,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "We Shall Fight on the Beaches",
     "speech": "We Shall Fight on the Beaches",
     "categories": ["courage", "leadership", "legacy", "inspirational"]
@@ -42,7 +42,7 @@
     "example": "Defiance rang through the promise to fight on the beaches and never surrender.",
     "partOfSpeech": "noun",
     "oratorId": 8,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "We Shall Fight on the Beaches",
     "speech": "We Shall Fight on the Beaches",
     "categories": ["courage", "leadership", "legacy", "democracy"]
@@ -78,7 +78,7 @@
     "example": "From Stettin in the Baltic to Trieste in the Adriatic an iron curtain fell—and vigilance became the price of free nations.",
     "partOfSpeech": "noun",
     "oratorId": 8,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "We Shall Fight on the Beaches",
     "speech": "We Shall Fight on the Beaches",
     "categories": ["courage", "democracy", "leadership"]
@@ -126,7 +126,7 @@
     "example": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
     "partOfSpeech": "noun",
     "oratorId": 8,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "We Shall Fight on the Beaches",
     "speech": "We Shall Fight on the Beaches",
     "categories": ["inspirational", "leadership", "courage"]
@@ -174,7 +174,7 @@
     "example": "No man can tame a tiger into a kitten by stroking it. There can be no appeasement with ruthlessness.",
     "partOfSpeech": "noun",
     "oratorId": 8,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "We Shall Fight on the Beaches",
     "speech": "We Shall Fight on the Beaches",
     "categories": ["courage", "leadership", "legacy"]
@@ -312,7 +312,7 @@
     "example": "He told the House the ordeal would be grievous, and that Britain would fight on the beaches all the same.",
     "partOfSpeech": "adjective",
     "oratorId": 8,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "We Shall Fight on the Beaches",
     "speech": "We Shall Fight on the Beaches",
     "categories": [
@@ -372,7 +372,7 @@
     "example": "Every flotilla that could cross the Channel, he said, would be answered from the shores and the streets.",
     "partOfSpeech": "noun",
     "oratorId": 8,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "We Shall Fight on the Beaches",
     "speech": "We Shall Fight on the Beaches",
     "categories": [
@@ -402,7 +402,7 @@
     "example": "He did not hide the predicament: invasion was possible, and surrender was not.",
     "partOfSpeech": "noun",
     "oratorId": 8,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "We Shall Fight on the Beaches",
     "speech": "We Shall Fight on the Beaches",
     "categories": [

@@ -42,7 +42,7 @@
     "example": "Perseverance answers danger with resolve: you think boxing is dangerous? So is giving up.",
     "partOfSpeech": "noun",
     "oratorId": 37,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Cinderella Man (2005)",
     "speech": "To the boxing commission",
     "categories": ["courage", "legacy"]
@@ -174,7 +174,7 @@
     "definition": "A firmly held belief or opinion.",
     "example": "Braddock fights from conviction: every punch puts milk on the table.",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": ["leadership", "courage"],
     "source": "Cinderella Man (2005)",
     "speech": "Braddock's personal credo"
@@ -186,7 +186,7 @@
     "definition": "The quality of being coherent and intelligible.",
     "example": "Braddock sees with Depression clarity: pride doesn't feed children, work does.",
     "partOfSpeech": "noun",
-    "complexity": "intermediate",
+    "complexity": "basic",
     "categories": ["leadership", "humanities"],
     "source": "Cinderella Man (2005)",
     "speech": "Braddock's personal credo"

@@ -30,7 +30,7 @@
     "example": "The bravest are surely those who have the clearest vision of what is before them, glory and danger alike, and yet with courage go out to meet it.",
     "partOfSpeech": "noun",
     "oratorId": 3,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Funeral Oration",
     "speech": "Pericles' Funeral Oration (Thucydides)",
     "categories": ["inspirational", "leadership", "courage"]
@@ -42,7 +42,7 @@
     "example": "We cultivate refinement without extravagance and knowledge without effeminacy; wealth we employ more for use than for show.",
     "partOfSpeech": "noun",
     "oratorId": 3,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Funeral Oration",
     "speech": "Pericles' Funeral Oration (Thucydides)",
     "categories": ["democracy", "humanities", "arts"]
@@ -90,7 +90,7 @@
     "example": "Make up your minds that happiness depends on being free, and freedom depends on being courageous.",
     "partOfSpeech": "noun",
     "oratorId": 3,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Funeral Oration",
     "speech": "Pericles' Funeral Oration (Thucydides)",
     "categories": ["humanities", "democracy", "inspirational"]
@@ -102,7 +102,7 @@
     "example": "Make up your minds that happiness depends on being free, and freedom depends on being courageous.",
     "partOfSpeech": "noun",
     "oratorId": 3,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Funeral Oration",
     "speech": "Pericles' Funeral Oration (Thucydides)",
     "categories": ["democracy", "humanities"]
@@ -246,7 +246,7 @@
     "example": "Our love of what is beautiful does not lead to extravagance; our love of the things of the mind does not make us soft.",
     "partOfSpeech": "noun",
     "oratorId": 3,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Funeral Oration",
     "speech": "Funeral Oration",
     "categories": [
@@ -276,7 +276,7 @@
     "example": "The bravest are surely those who have the clearest vision of what is before them, glory and danger alike, and yet notwithstanding go out to meet it.",
     "partOfSpeech": "adverb",
     "oratorId": 3,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "Funeral Oration",
     "speech": "Pericles' Funeral Oration (Thucydides)",
     "categories": [
@@ -306,7 +306,7 @@
     "example": "Their epitaphs are to be found not only in their own land but in foreign countries, not graven on stone but living in the hearts and minds of men.",
     "partOfSpeech": "noun",
     "oratorId": 3,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Funeral Oration",
     "speech": "Pericles' Funeral Oration (Thucydides)",
     "categories": [
@@ -321,7 +321,7 @@
     "example": "The whole world is the sepulchre of illustrious men.",
     "partOfSpeech": "adjective",
     "oratorId": 3,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Funeral Oration",
     "speech": "Pericles' Funeral Oration (Thucydides)",
     "categories": [
@@ -351,7 +351,7 @@
     "example": "We obey the laws themselves, especially those which are for the protection of the oppressed, and those unwritten laws which it is an acknowledged shame to break.",
     "partOfSpeech": "adjective",
     "oratorId": 3,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "Funeral Oration",
     "speech": "Funeral Oration",
     "categories": [

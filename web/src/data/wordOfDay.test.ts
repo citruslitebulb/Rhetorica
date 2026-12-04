@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { defaultPreferences, type StudyPreferences } from '../storage/preferences';
 import type { Word } from '../types';
-import { ensureWordOfDay, resolveOratorId, selectUnseen } from './wordOfDay';
+import { ensureWordOfDay, poolKey, resolveOratorId, selectUnseen } from './wordOfDay';
 
 function word(partial: Partial<Word> & Pick<Word, 'id' | 'word' | 'oratorId'> & { complexity?: string }): Word {
   return {
@@ -108,5 +108,51 @@ describe('word of the day', () => {
     const next = ensureWordOfDay(library, first.preferences, visible, '2026-01-02', 2);
     expect(next.word?.id).not.toBe(first.word?.id);
     expect(next.preferences.shownWotdIds).toContain(first.word?.id);
+  });
+
+  it('keeps Any level on the historical pool key and suffixes a selected union', () => {
+    expect(poolKey(null, [], false, false, new Set())).toBe('all|lit:0|fic:0');
+    expect(poolKey(null, [], true, false, new Set(['advanced']))).toBe('all|lit:1|fic:0|cx:advanced');
+    expect(poolKey(null, [], true, false, new Set(['advanced', 'intermediate']))).toBe(
+      'all|lit:1|fic:0|cx:intermediate,advanced',
+    );
+  });
+
+  it('draws Advanced only from advanced words, and Basic includes beginner', () => {
+    const mixed = [
+      word({ id: 1, word: 'king', oratorId: 10, complexity: 'basic' }),
+      word({ id: 2, word: 'lamp', oratorId: 10, complexity: 'beginner' }),
+      word({ id: 3, word: 'perfidy', oratorId: 10, complexity: 'advanced' }),
+      word({ id: 4, word: 'resolve', oratorId: 10, complexity: 'intermediate' }),
+    ];
+    expect(selectUnseen(mixed, 10, new Set(), 1, [], null, new Set(['advanced'])).word?.word).toBe('perfidy');
+    const basic = selectUnseen(mixed, 10, new Set(), 1, [], null, new Set(['basic']));
+    expect(['king', 'lamp']).toContain(basic.word?.word);
+    expect(basic.word?.word).not.toBe('perfidy');
+    expect(basic.word?.word).not.toBe('resolve');
+  });
+
+  it('starts a new cycle when complexity changes, including later the same day', () => {
+    const mixed = [
+      word({ id: 1, word: 'king', oratorId: 10, complexity: 'basic' }),
+      word({ id: 3, word: 'perfidy', oratorId: 10, complexity: 'advanced' }),
+      word({ id: 4, word: 'resolve', oratorId: 10, complexity: 'intermediate' }),
+    ];
+    const visible = [10];
+    const first = ensureWordOfDay(mixed, prefs({ selectedOratorId: 10, wordComplexity: 'all' }), visible, '2026-12-04', 338);
+    expect(first.word?.complexity).not.toBe('basic');
+    const advanced = ensureWordOfDay(
+      mixed,
+      { ...first.preferences, wordComplexity: 'advanced' },
+      visible,
+      '2026-12-04',
+      338,
+    );
+    expect(advanced.changed).toBe(true);
+    expect(advanced.word?.word).toBe('perfidy');
+    expect(advanced.preferences.shownWotdPoolKey).toContain('|cx:advanced');
+    const again = ensureWordOfDay(mixed, advanced.preferences, visible, '2026-12-04', 338);
+    expect(again.changed).toBe(false);
+    expect(again.word?.id).toBe(advanced.word?.id);
   });
 });

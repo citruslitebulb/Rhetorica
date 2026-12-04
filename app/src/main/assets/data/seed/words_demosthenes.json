@@ -22,7 +22,7 @@
     "example": "You have no idea what is coming. You are blind to the danger that stands at your gates. The time for deliberation is past; the time for action is now.",
     "partOfSpeech": "noun",
     "oratorId": 1,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "First Philippic",
     "speech": "Philippic 1",
     "categories": [
@@ -39,7 +39,7 @@
     "example": "It is not by the number of ships or the weight of treasure that wars are decided, but by the courage of those who fight for freedom.",
     "partOfSpeech": "noun",
     "oratorId": 1,
-    "complexity": "intermediate",
+    "complexity": "basic",
     "source": "Third Philippic",
     "speech": "Philippic 3",
     "categories": [
@@ -287,7 +287,7 @@
     "example": "The man who has never been tested by adversity cannot know the strength of his own soul.",
     "partOfSpeech": "noun",
     "oratorId": 1,
-    "complexity": "advanced",
+    "complexity": "intermediate",
     "source": "On the Crown",
     "speech": "On the Crown (De Corona)",
     "categories": [
@@ -304,7 +304,7 @@
     "example": "Philip's gold buys the mercenary, Demosthenes warns, while Athens will not pay its own citizens to fight.",
     "partOfSpeech": "noun",
     "oratorId": 1,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "First Philippic",
     "speech": "Philippic 1",
     "categories": [
@@ -336,7 +336,7 @@
     "example": "He who has truth on his side need not fear the multitude.",
     "partOfSpeech": "noun",
     "oratorId": 1,
-    "complexity": "intermediate",
+    "complexity": "advanced",
     "source": "On the Crown",
     "speech": "On the Crown (De Corona)",
     "categories": [
