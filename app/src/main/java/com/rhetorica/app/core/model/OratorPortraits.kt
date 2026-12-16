@@ -103,10 +103,11 @@ object OratorPortraits {
             .replace(".", " ")
             .split(Regex("\\s+"))
             .filter { it.isNotBlank() && !it.equals("jr", ignoreCase = true) && !it.equals("mr", ignoreCase = true) }
-        return when {
-            parts.size >= 3 -> parts.take(3).joinToString("") { it.first().uppercaseChar().toString() }
-            parts.size == 2 -> parts.joinToString("") { it.first().uppercaseChar().toString() }
-            else -> parts.first().take(2).uppercase()
+        return when (parts.size) {
+            0 -> "?"
+            1 -> parts.first().take(2).uppercase()
+            2 -> parts.joinToString("") { it.first().uppercaseChar().toString() }
+            else -> parts.take(3).joinToString("") { it.first().uppercaseChar().toString() }
         }
     }
 }
